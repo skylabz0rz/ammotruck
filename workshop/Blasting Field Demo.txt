@@ -1,0 +1,7 @@
+A small, flat Dirt Town test site for the [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3864886982]M923A Ammo Truck and Blasting Field Gear[/url]. You start beside a Forward Station with a stock truck, a dozer, and a short dirt ridge nearby.
+
+Subscribe to this map and open Blasting Field Demo from the site register. Subscribe to the companion gear pack to order the M923A from the Forward Station. The map itself works with the base game.
+
+The truck's cargo console, animated unloading, and in-game blast effects are single-player features of [url=https://github.com/skylabz0rz/ammotruck/releases/tag/v0.8.50]Dirt Town Blasting 0.8.50[/url] and require the separate [url=https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.7]Dirt Town Mod Loader[/url].
+
+Coded with OpenAI.

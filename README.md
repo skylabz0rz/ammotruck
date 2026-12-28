@@ -1,5 +1,7 @@
 # M923A Ammo Truck | Dirt Town Blasting 0.8.50
 
+On Steam Workshop, subscribe to the [M923A Ammo Truck and Blasting Field Gear](https://steamcommunity.com/sharedfiles/filedetails/?id=3864886982) for the vehicles and attachments. The [Blasting Field Demo map](https://steamcommunity.com/sharedfiles/filedetails/?id=3864887748) is a separate subscription. For the single-player cargo console, animated unloading, and blast effects, use the plugin setup below.
+
 Requires Dirt Town Steam public build `8bc760ee0dcf` (Steam build 27535554).
 Install [Dirt Town Mod Loader](https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.7) separately. Version 4.1.7 supports this public game build.
 The ZIP includes the blasting plugin, the native Field Gear package and a separate

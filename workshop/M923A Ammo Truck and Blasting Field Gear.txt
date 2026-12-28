@@ -1,0 +1,8 @@
+Order the M923A 5-Ton Ammo Truck under Machines at the Forward Station. Look under Attachments for the Field Howitzer trailer, supply crates, and other field gear. The Workshop subscription gives you all ten items, including the truck with working drive, tow, and winch controls. You can use the vehicles and attachments in co-op.
+
+Try the truck on [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3864887748]Blasting Field Demo[/url], a companion Workshop map with a Forward Station and a dirt test ridge.
+
+[b]Single-player features[/b]
+For the truck's cargo console, animated unloading hoist, and in-game blast effects, install [url=https://github.com/veilednet/DirtTownModLoader/releases/tag/v4.1.7]Dirt Town Mod Loader 4.1.7[/url] separately. Close Dirt Town, extract the [url=https://github.com/skylabz0rz/ammotruck/releases/tag/v0.8.50]complete Dirt Town Blasting 0.8.50 ZIP from GitHub[/url] beside dirttown.exe, then restart the game. The plugin targets Dirt Town build 8bc760ee0dcf.
+
+Version 0.8.50. Coded with OpenAI.
