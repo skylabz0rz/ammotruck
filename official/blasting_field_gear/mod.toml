@@ -1,0 +1,44 @@
+format = 2
+id = "blasting_field_gear"
+name = "Blasting Field Gear"
+version = 34
+
+[[item]]
+id = "dtb_box"
+file = "dtb_box.toml"
+
+[[item]]
+id = "dtb_digital"
+file = "dtb_digital.toml"
+
+[[item]]
+id = "dtb_spool"
+file = "dtb_spool.toml"
+
+[[item]]
+id = "dtb100"
+file = "dtb100.toml"
+
+[[item]]
+id = "dtb500"
+file = "dtb500.toml"
+
+[[item]]
+id = "dtb_cr100"
+file = "dtb_cr100.toml"
+
+[[item]]
+id = "dtb_cr500"
+file = "dtb_cr500.toml"
+
+[[item]]
+id = "dtb_m923"
+file = "dtb_m923.toml"
+
+[[item]]
+id = "dtb_howitzer"
+file = "dtb_howitzer.toml"
+
+[[item]]
+id = "dtb_round"
+file = "dtb_round.toml"

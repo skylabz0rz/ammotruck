@@ -1,0 +1,27 @@
+name = "Dirt Town Blasting"
+version = "0.8.50"
+description = "Order blasting gear through Forward Station Attachments, then wire and fire charges."
+loader = "4.0"
+game = ["8bc760ee0dcf"]
+events = ["frame"]
+
+[[site_edit]]
+file = "rock.toml"
+find = "max_charges = 3"
+replace = "max_charges = 48"
+
+[[setting]]
+name = "timer box"
+default = "Ctrl+K"
+help = "Open or close the blasting box in a single-player site."
+
+[[setting]]
+name = "connect lead"
+default = "Ctrl+L"
+help = "Connect the held wire to the closest charge or spare spool."
+
+[[setting]]
+name = "next wire group"
+default = "Tab"
+help = "Select the next available wire group while holding the spool."
+

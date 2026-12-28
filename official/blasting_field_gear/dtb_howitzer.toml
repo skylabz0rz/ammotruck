@@ -1,0 +1,148 @@
+name = "Field Howitzer"
+
+[scripts]
+render = "dtb_howitzer_render.luau"
+step = "dtb_howitzer_legs.luau"
+
+[model]
+file = "dtb_howitzer.mesh"
+rig = "dtb_howitzer_rig.toml"
+frames = [{ body = "carriage" }]
+
+[[body]]
+name = "carriage"
+part = "body"
+mass = 2100
+center_of_mass = [0, 0.64, 0.16]
+inertia_box = [0.97, 0.78, 1.58]
+friction = 0.82
+damping = { linear = 0.13, angular = 0.35 }
+shape = [
+  { box = [0.67, 0.12, 0.84], at = [0, 0.66, -0.05] },
+  { box = [0.63, 0.19, 0.43], at = [0, 0.93, 0.01] },
+  { box = [0.51, 0.24, 0.32], at = [0, 1.29, 0] },
+  { box = [0.14, 0.10, 0.74], at = [0, 0.70, 1.47] },
+  { box = [0.15, 0.033, 0.14], at = [0, 0.14, 1.86] },
+]
+
+[[body]]
+name = "leg_left"
+part = "leg_left"
+origin = [-0.66, 0.61, -1.08]
+center_of_mass = [-0.66, 1.12, -1.08]
+mass = 28
+inertia_box = [0.14, 0.54, 0.12]
+friction = 0.96
+damping = { linear = 0.18, angular = 0.75 }
+shape = [
+  { box = [0.062, 0.46, 0.042], at = [-0.66, 1.10, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [-0.602, 1.693, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [-0.66, 1.625, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [-0.718, 1.557, -1.08] },
+]
+
+[[body]]
+name = "leg_right"
+part = "leg_right"
+origin = [0.66, 0.61, -1.08]
+center_of_mass = [0.66, 1.12, -1.08]
+mass = 28
+inertia_box = [0.14, 0.54, 0.12]
+friction = 0.96
+damping = { linear = 0.18, angular = 0.75 }
+shape = [
+  { box = [0.062, 0.46, 0.042], at = [0.66, 1.10, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [0.602, 1.693, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [0.66, 1.625, -1.08] },
+  { box = [0.045, 0.042, 0.087], at = [0.718, 1.557, -1.08] },
+]
+
+[[joint]]
+name = "fold_left"
+kind = "hinge"
+parent = "carriage"
+child = "leg_left"
+at = [-0.66, 0.61, -1.08]
+axis = [0, 0, 1]
+min_deg = 0
+max_deg = 131
+
+[[joint]]
+name = "fold_right"
+kind = "hinge"
+parent = "carriage"
+child = "leg_right"
+at = [0.66, 0.61, -1.08]
+axis = [0, 0, -1]
+min_deg = 0
+max_deg = 131
+
+[[ram]]
+name = "left_leg_ram"
+joint = "fold_left"
+pump = "hand"
+rate_deg = 57
+relief = 4500
+
+[[ram]]
+name = "right_leg_ram"
+joint = "fold_right"
+pump = "hand"
+rate_deg = 57
+relief = 4500
+
+[[control]]
+name = "stabilizers"
+label = "Stabilizer legs"
+kind = "toggle"
+prompts = [
+  { when = "stabilizers.value", text = "Fold stabilizer legs" },
+  { text = "Deploy stabilizer legs" },
+]
+
+[[panel]]
+name = "stabilizer_panel"
+body = "carriage"
+at = [0, 0.74, -1.14]
+reach = 1.03
+reach_up = 1.35
+controls = ["stabilizers"]
+
+[wheels]
+radius = 0.57
+width = 0.39
+mass = 82
+rim_radius = 0.29
+tyre_freq = 3.6
+friction = 0.92
+rolling_resistance = 0.023
+brake_torque = 3000
+color = [0.14, 0.14, 0.12]
+
+[[axle]]
+name = "main"
+body = "carriage"
+z = 0
+y = 0.57
+track = 1.88
+mount = "tyre"
+
+[tow_eye]
+eye = [0, 0.69, 2.26]
+like = "bale_trailer"
+reach = 0.36
+reach_y = 0.62
+draw_rate = 0.50
+yaw_max_deg = 70
+pitch_max_deg = 26
+roll_max_deg = 17
+
+[[recovery]]
+body = "carriage"
+side = "rear"
+at = [0.54, 0.68, -0.89]
+
+[[recovery]]
+body = "carriage"
+side = "rear"
+at = [-0.54, 0.68, -0.89]

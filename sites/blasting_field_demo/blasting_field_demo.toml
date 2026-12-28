@@ -1,0 +1,31 @@
+name = "Blasting Field Demo"
+
+recipe = [
+    { tool = "site_set", kind = "weather", season = "summer", wetness = 0 },
+    { tool = "attachment", name = "forward_station", x = 63, z = 73, yaw_deg = 90 },
+    { tool = "raise", material = "dirt", x = 54, z = 49, radius = 6, hardness = 0.45, thickness = 1.6, points = [[54, 49, 1.6], [58, 49, 1.6], [62, 49, 1.6], [66, 49, 1.6], [70, 49, 1.6]] },
+]
+
+[site]
+cells = 512
+cell_size = 0.25
+base = 0.0
+layers = [{ material = "dirt", thickness = 30, density = 1 }]
+
+[field]
+spacing = 10
+height = 30
+
+[avatar]
+position = [63.0, 68.0]
+yaw = 0
+
+[dozer]
+x = 72.0
+z = 63.0
+yaw_deg = 0
+
+[truck]
+x = 53.0
+z = 64.0
+yaw_deg = 0

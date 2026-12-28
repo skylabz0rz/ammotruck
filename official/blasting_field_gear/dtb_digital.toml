@@ -1,0 +1,20 @@
+name = "Digital det box"
+
+[model]
+file = "dtb_digital.mesh"
+color = [1.0, 1.0, 1.0]
+
+[hooks]
+bar = [0, 0.270, 0]
+ear_x = 0.12
+seat_radius = 0.04
+
+[[body]]
+name = "case"
+part = "body"
+mass = 18
+center_of_mass = [0, 0, 0]
+inertia_box = [0.30, 0.133, 0.235]
+friction = 0.85
+damping = { linear = 0.16, angular = 0.54 }
+shape = [{ box = [0.30, 0.1325, 0.235], at = [0, 0.1325, 0], grains = true }]

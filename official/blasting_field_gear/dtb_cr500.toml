@@ -1,0 +1,32 @@
+name = "500 lb supply crate"
+
+[model]
+file = "dtb_cr500.mesh"
+
+[hooks]
+bar = [0, 0.975, 0]
+ear_x = 0.12
+seat_radius = 0.04
+
+[[body]]
+name = "case"
+part = "body"
+mass = 185
+center_of_mass = [0, 0.400, 0]
+inertia_box = [0.64, 0.455, 1.33]
+friction = 0.85
+shape = [
+  { box = [0.64, 0.400, 1.33], at = [0, 0.510, 0] },
+  { box = [0.085, 0.07, 1.33], at = [0.500, 0.07, 0] },
+  { box = [0.085, 0.07, 1.33], at = [-0.500, 0.07, 0] },
+]
+
+[[recovery]]
+body = "case"
+side = "front"
+at = [0, 0.619, 1.370]
+
+[[recovery]]
+body = "case"
+side = "rear"
+at = [0, 0.619, -1.370]

@@ -1,0 +1,7 @@
+[[road_wheel]]
+part = "wheel_0"
+wheel = 0
+
+[[road_wheel]]
+part = "wheel_1"
+wheel = 1

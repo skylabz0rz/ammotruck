@@ -1,0 +1,24 @@
+name = "Surplus 100 lb bomb"
+
+[model]
+file = "dtb100.mesh"
+color = [1.0, 1.0, 1.0]
+
+[hooks]
+bar = [0, 0.345, 0]
+ear_x = 0.12
+seat_radius = 0.04
+
+[[body]]
+name = "case"
+part = "body"
+mass = 42
+center_of_mass = [0, 0, 0]
+inertia_box = [0.18, 0.18, 0.51]
+friction = 0.85
+damping = { linear = 0.16, angular = 0.54 }
+shape = [
+  { box = [0.09, 0.10, 0.09], at = [0, 0.18, -0.34], grains = true },
+  { box = [0.175, 0.18, 0.235], at = [0, 0.18, -0.022], grains = true },
+  { box = [0.155, 0.166, 0.167], at = [0, 0.18, 0.394], grains = true },
+]

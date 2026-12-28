@@ -1,0 +1,30 @@
+name = "Surplus 500 lb bomb (Mk 82)"
+
+[model]
+file = "dtb500.mesh"
+color = [1.0, 1.0, 1.0]
+
+[hooks]
+bar = [0, 0.429, 0]
+ear_x = 0.156
+seat_radius = 0.052
+
+[[recovery]]
+body = "case"
+side = "front"
+at = [0, 0.5213, 0]
+
+[[body]]
+name = "case"
+part = "body"
+mass = 152
+center_of_mass = [0, 0, 0]
+inertia_box = [0.2145, 0.2145, 1.118]
+friction = 0.85
+damping = { linear = 0.16, angular = 0.54 }
+shape = [
+  { box = [0.1105, 0.1105, 0.195], at = [0, 0.2145, -0.858], grains = true },
+  { box = [0.2106, 0.2145, 0.455], at = [0, 0.2145, -0.26], grains = true },
+  { box = [0.1625, 0.1599, 0.299], at = [0, 0.2145, 0.481], grains = true },
+  { box = [0.208, 0.208, 0.169], at = [0, 0.2145, 0.936], grains = true },
+]

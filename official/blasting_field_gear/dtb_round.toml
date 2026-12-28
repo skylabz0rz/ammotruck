@@ -1,0 +1,23 @@
+name = "Quarry howitzer round"
+
+[model]
+file = "dtb_round.mesh"
+color = [1.0, 1.0, 1.0]
+
+[hooks]
+bar = [0, 0.235, 0.10]
+ear_x = 0.12
+seat_radius = 0.04
+
+[[body]]
+name = "round"
+part = "body"
+mass = 13
+center_of_mass = [0, 0, 0]
+inertia_box = [0.13, 0.13, 0.31]
+friction = 0.89
+damping = { linear = 0.16, angular = 0.55 }
+shape = [
+  { box = [0.105, 0.112, 0.23], at = [0, 0.112, 0.065], grains = true },
+  { box = [0.065, 0.066, 0.077], at = [0, 0.13, -0.237], grains = true },
+]
